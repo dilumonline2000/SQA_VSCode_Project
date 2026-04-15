@@ -1,0 +1,14 @@
+{
+  "name": "member3-cypress-pixelssuite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Member 3 Cypress tests for PixelsSuite",
+  "scripts": {
+    "open": "cypress open",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.0"
+  }
+}
